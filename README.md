@@ -1,2 +1,1 @@
-# sky
-sky week-3
+MOON IS THE SKY
